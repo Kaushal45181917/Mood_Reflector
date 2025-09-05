@@ -1,0 +1,146 @@
+body{
+    font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", "Android Emoji", "EmojiSymbols", "Symbola", sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color:rgb(247, 240, 240);
+    color: #333333;
+    background-size: 25% 50%;
+}
+#container{
+    background-color: rgb(229, 216, 216);
+    height: 500px;
+    width: 500px;
+    text-align: center;
+    box-shadow: 10px 10px 10px 10px lightblue;
+    border-radius: 4px;
+}
+.btn{
+    display:inline;
+    background-color: yellowgreen;
+    height: 80px;
+    width:80px;
+    transition: background-color 0.2s;
+    transition: transform 0.2s;
+}
+.btn:hover{
+    background-color:lightblue;
+    transform: translateY(-6px);
+}
+#displaybox-1{
+    display: none;
+    background-size:100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 70px;
+    margin-top: 20px;
+    padding: 20px;
+    height: 200px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+   box-shadow: 10px 10px #b482004d;
+   transition: background-color 0.2s;
+    transition: transform 0.2s;
+   font-family: 'Simple Brush Script', cursive;
+    font-size: 30px;
+     animation: fadeOutIn 1s ease-in-out;
+}
+#displaybox-2{
+    display: none;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 70px;
+    margin-top: 20px;
+    padding: 20px;
+    height: 200px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 10px 10px #001e6459;
+    transition: background-color 0.2s;
+    transition: transform 0.2s;
+    font-family: 'Simple Brush Script', cursive;
+    font-size: 30px;
+     animation: fadeOutIn 1s ease-in-out;
+}
+#displaybox-3{
+    display: none;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 70px;
+    margin-top: 20px;
+    padding: 20px;
+    height: 200px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 10px 10px #9600004d;
+    transition: background-color 0.2s;
+    transition: transform 0.2s;
+    font-family: 'Simple Brush Script', cursive;
+    font-size: 30px;
+     animation: fadeOutIn 1s ease-in-out;
+}
+#displaybox-4{
+    display: none;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 70px;
+    margin-top: 20px;
+    padding: 20px;
+    height: 200px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 10px 10px #32323233;
+    transition: background-color 0.2s;
+    transition: transform 0.2s;
+    font-family: 'Simple Brush Script', cursive;
+    font-size: 30px;
+     animation: fadeOutIn 1s ease-in-out;
+}
+#displaybox-5{
+    display: none;
+    background-size: 100% 100%;
+    background-position: center;
+    object-fit: cover;
+    background-repeat: no-repeat;
+    margin-left: 70px;
+    margin-top: 20px;
+    padding: 20px;
+    height: 200px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 10px 10px #00000080;
+     transition: background-color 0.2s;
+    transition: transform 0.2s;
+   font-family: 'Simple Brush Script', cursive;
+    font-size: 30px;
+    animation: fadeOutIn 1s ease-in-out;
+}
+@keyframes fadeOutIn {
+    0%{
+        opacity: 1;
+    }
+    50%{
+        opacity: 0.3;
+    }
+    100%{
+        opacity: 1;
+    }
+}
